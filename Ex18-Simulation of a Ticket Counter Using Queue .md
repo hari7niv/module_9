@@ -13,8 +13,8 @@ To simulate the functioning of a ticket counter that operates on a First-In-Firs
 ## Program:
 ```
 /*
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 */
 ```
 ```
