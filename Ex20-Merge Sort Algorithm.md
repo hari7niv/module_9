@@ -17,8 +17,8 @@ To design a program that sorts a given array of integers in ascending order with
 ## Program:
 ```
 /*
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 */
 ```
 ```
