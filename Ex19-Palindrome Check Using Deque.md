@@ -18,8 +18,8 @@ To design a program that checks whether a given message is a palindrome by remov
 ## Program:
 ```
 /*
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 */
 ```
 ```
