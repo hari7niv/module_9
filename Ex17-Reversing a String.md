@@ -18,8 +18,8 @@ To write a Java program that reverses an input string using a stack, without usi
 ## Program:
 ```
 /*
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 */
 ```
 ```
