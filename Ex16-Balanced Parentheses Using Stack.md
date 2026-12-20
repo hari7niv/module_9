@@ -19,8 +19,8 @@ To write a Java program that verifies whether the parentheses (brackets) in an i
 ## Program:
 ```
 /*
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 */
 ```
 ```
